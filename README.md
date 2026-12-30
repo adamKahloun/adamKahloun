@@ -16,10 +16,6 @@
 
 <br/>
 
-<a href="https://github.com/adamKahloun">
-    <img src="https://github-stats-alpha.vercel.app/api?username=adamKahloun&cc=22272e&tc=37BCF6&ic=fff&bc=0000" alt="GitHub Stats">
-</a>
-
 </p>
 
 * 🎓 M.S. in Computer Science, **New York University — Courant Institute of Mathematical Sciences** (New York, NY), Expected May 2028. Coursework: *Fundamental Algorithms, Programming Languages, Realtime and Big Data Analytics*.
