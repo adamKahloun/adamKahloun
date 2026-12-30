@@ -4,7 +4,7 @@
 </a>
 <br/>
 
-<a href="CV_summer27.pdf">
+<a href="https://adamkahloun.github.io/adamKahloun/CV_summer27.pdf">
     <img src="https://img.shields.io/badge/PDF-CV-red?style=flat-square&logo=adobe&logoColor=white" alt="CV PDF">
 </a>
 <a href="https://www.linkedin.com/in/kahlounadam">
